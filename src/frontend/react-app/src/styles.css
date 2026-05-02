@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --line: rgba(255, 233, 190, 0.24);
+  --text-main: #f3e8d2;
+  --text-muted: #cabda4;
+  --accent: #f06a1f;
+  --accent-soft: #ffbf99;
+  --card-strong: rgba(255, 248, 233, 0.14);
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans Condensed", "Trebuchet MS", sans-serif;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
